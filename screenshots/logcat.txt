@@ -1,0 +1,82 @@
+Logcat OkHttp - Aplikasi Akademik (com.bi2511510008.akademik)
+Emulator Akademik_API34, BASE_URL http://10.0.2.2/uts/api/
+
+==============================================================================
+01 - Uji Koneksi API
+==============================================================================
+12-04 22:24:19.421 I/okhttp.OkHttpClient( 6315): --> GET http://10.0.2.2/uts/api/mahasiswa.php
+12-04 22:24:19.421 I/okhttp.OkHttpClient( 6315): --> END GET
+12-04 22:24:19.943 I/okhttp.OkHttpClient( 6315): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php (521ms)
+12-04 22:24:19.945 I/okhttp.OkHttpClient( 6315): <-- END HTTP (1188-byte body)
+12-04 22:24:24.126 I/okhttp.OkHttpClient( 6315): --> GET http://10.0.2.2/uts/api/mahasiswa.php
+12-04 22:24:24.127 I/okhttp.OkHttpClient( 6315): --> END GET
+12-04 22:24:24.142 I/okhttp.OkHttpClient( 6315): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php (14ms)
+12-04 22:24:24.149 I/okhttp.OkHttpClient( 6315): <-- END HTTP (1188-byte body)
+
+==============================================================================
+03 - GET Search NIM sendiri
+==============================================================================
+12-04 22:24:36.845 I/okhttp.OkHttpClient( 6315): --> GET http://10.0.2.2/uts/api/mahasiswa.php?search=2511510008
+12-04 22:24:36.845 I/okhttp.OkHttpClient( 6315): --> END GET
+12-04 22:24:37.359 I/okhttp.OkHttpClient( 6315): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php?search=2511510008 (513ms)
+12-04 22:24:37.362 I/okhttp.OkHttpClient( 6315): <-- END HTTP (296-byte body)
+
+==============================================================================
+05 - POST Tambah (201 Created) + auto-refresh
+==============================================================================
+12-04 22:23:37.513 I/okhttp.OkHttpClient( 5414): --> GET http://10.0.2.2/uts/api/mahasiswa.php
+12-04 22:23:37.513 I/okhttp.OkHttpClient( 5414): --> END GET
+12-04 22:23:38.028 I/okhttp.OkHttpClient( 5414): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php (515ms)
+12-04 22:23:38.033 I/okhttp.OkHttpClient( 5414): <-- END HTTP (961-byte body)
+12-04 22:24:04.699 I/okhttp.OkHttpClient( 5414): --> POST http://10.0.2.2/uts/api/mahasiswa.php
+12-04 22:24:04.699 I/okhttp.OkHttpClient( 5414): --> END POST (59-byte body)
+12-04 22:24:05.206 I/okhttp.OkHttpClient( 5414): <-- 201 Created http://10.0.2.2/uts/api/mahasiswa.php (506ms)
+12-04 22:24:05.208 I/okhttp.OkHttpClient( 5414): <-- END HTTP (274-byte body)
+12-04 22:24:05.230 I/okhttp.OkHttpClient( 5414): --> GET http://10.0.2.2/uts/api/mahasiswa.php
+12-04 22:24:05.230 I/okhttp.OkHttpClient( 5414): --> END GET
+12-04 22:24:05.251 I/okhttp.OkHttpClient( 5414): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php (21ms)
+12-04 22:24:05.255 I/okhttp.OkHttpClient( 5414): <-- END HTTP (1188-byte body)
+
+==============================================================================
+06 - PUT Edit (200 OK)
+==============================================================================
+12-04 22:25:11.996 I/okhttp.OkHttpClient( 6772): --> GET http://10.0.2.2/uts/api/mahasiswa.php
+12-04 22:25:11.997 I/okhttp.OkHttpClient( 6772): --> END GET
+12-04 22:25:12.516 I/okhttp.OkHttpClient( 6772): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php (518ms)
+12-04 22:25:12.520 I/okhttp.OkHttpClient( 6772): <-- END HTTP (1188-byte body)
+12-04 22:25:28.431 I/okhttp.OkHttpClient( 6772): --> PUT http://10.0.2.2/uts/api/mahasiswa.php?id=14
+12-04 22:25:28.431 I/okhttp.OkHttpClient( 6772): --> END PUT (59-byte body)
+12-04 22:25:28.948 I/okhttp.OkHttpClient( 6772): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php?id=14 (516ms)
+12-04 22:25:28.950 I/okhttp.OkHttpClient( 6772): <-- END HTTP (267-byte body)
+12-04 22:25:28.982 I/okhttp.OkHttpClient( 6772): --> GET http://10.0.2.2/uts/api/mahasiswa.php
+12-04 22:25:28.982 I/okhttp.OkHttpClient( 6772): --> END GET
+12-04 22:25:28.994 I/okhttp.OkHttpClient( 6772): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php (11ms)
+12-04 22:25:28.996 I/okhttp.OkHttpClient( 6772): <-- END HTTP (1186-byte body)
+
+==============================================================================
+07 - DELETE Hapus (200 OK)
+==============================================================================
+12-04 22:26:20.025 I/okhttp.OkHttpClient( 8019): --> GET http://10.0.2.2/uts/api/mahasiswa.php
+12-04 22:26:20.026 I/okhttp.OkHttpClient( 8019): --> END GET
+12-04 22:26:20.545 I/okhttp.OkHttpClient( 8019): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php (519ms)
+12-04 22:26:20.549 I/okhttp.OkHttpClient( 8019): <-- END HTTP (1186-byte body)
+12-04 22:26:29.160 I/okhttp.OkHttpClient( 8019): --> DELETE http://10.0.2.2/uts/api/mahasiswa.php?id=14
+12-04 22:26:29.160 I/okhttp.OkHttpClient( 8019): --> END DELETE
+12-04 22:26:29.244 I/okhttp.OkHttpClient( 8019): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php?id=14 (83ms)
+12-04 22:26:29.246 I/okhttp.OkHttpClient( 8019): <-- END HTTP (268-byte body)
+12-04 22:26:29.256 I/okhttp.OkHttpClient( 8019): --> GET http://10.0.2.2/uts/api/mahasiswa.php
+12-04 22:26:29.257 I/okhttp.OkHttpClient( 8019): --> END GET
+12-04 22:26:29.272 I/okhttp.OkHttpClient( 8019): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php (15ms)
+12-04 22:26:29.274 I/okhttp.OkHttpClient( 8019): <-- END HTTP (961-byte body)
+
+==============================================================================
+08 - Kasus gagal (409 Conflict)
+==============================================================================
+12-04 22:25:39.744 I/okhttp.OkHttpClient( 7154): --> GET http://10.0.2.2/uts/api/mahasiswa.php
+12-04 22:25:39.745 I/okhttp.OkHttpClient( 7154): --> END GET
+12-04 22:25:40.270 I/okhttp.OkHttpClient( 7154): <-- 200 OK http://10.0.2.2/uts/api/mahasiswa.php (525ms)
+12-04 22:25:40.275 I/okhttp.OkHttpClient( 7154): <-- END HTTP (1186-byte body)
+12-04 22:26:06.731 I/okhttp.OkHttpClient( 7154): --> POST http://10.0.2.2/uts/api/mahasiswa.php
+12-04 22:26:06.732 I/okhttp.OkHttpClient( 7154): --> END POST (59-byte body)
+12-04 22:26:07.250 I/okhttp.OkHttpClient( 7154): <-- 409 Conflict http://10.0.2.2/uts/api/mahasiswa.php (518ms)
+12-04 22:26:07.251 I/okhttp.OkHttpClient( 7154): <-- END HTTP (79-byte body)

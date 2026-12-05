@@ -1,0 +1,11 @@
+<resources>
+    <!-- Tema merah -->
+    <color name="merah">#C62828</color>
+    <color name="merah_gelap">#8E0000</color>
+    <color name="merah_muda">#FFEBEE</color>
+    <color name="putih">#FFFFFFFF</color>
+    <color name="hitam">#FF000000</color>
+    <color name="abu_teks">#616161</color>
+    <color name="hijau_sukses">#2E7D32</color>
+    <color name="latar">#FAFAFA</color>
+</resources>

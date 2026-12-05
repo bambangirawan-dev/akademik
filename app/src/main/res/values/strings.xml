@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Akademik</string>
+    <string name="title_tambah">Tambah Mahasiswa</string>
+    <string name="title_edit">Edit Mahasiswa</string>
+</resources>
